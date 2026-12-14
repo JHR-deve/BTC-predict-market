@@ -1,0 +1,39 @@
+# Local accounts, prices, backups and logs
+*.sqlite*
+*.db*
+*.sql
+*.log
+*.err
+*.out
+*.bak
+*.tmp
+data/
+backups/
+logs/
+*.zip
+*.tar*
+# Local secrets and private setup
+.env*
+*.env
+*.pem
+*.key
+*.pfx
+*.p12
+*.pub
+predict-api-key*
+BTC5mPaper/
+credentials*
+secrets*
+.ssh/
+# Editors, browser captures and Python
+.codex*/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+.coverage
